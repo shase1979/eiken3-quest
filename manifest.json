@@ -1,0 +1,17 @@
+{
+  "name": "英検3級 単語クエスト",
+  "short_name": "英検3級クエスト",
+  "description": "英検3級の頻出単語・熟語をゲーム感覚で覚える4択クイズアプリ",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#4f46e5",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
